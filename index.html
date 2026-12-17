@@ -14,6 +14,7 @@
         padding: 50px;
         box-shadow: 0 0 30px rgba(0 250, 154, 0.15);
      }
+     
      .apresentaçao { display: flex;
       align-items: center;
       gap: 30px;
@@ -23,6 +24,7 @@
       border: 1px solid #1b6806;
       transition: transform 0.3s ease ;
       font-family: Arial, Helvetica, sans-serif;
+     
 }
 .apresentaçao:hover{
    transform: translate(-6px);
@@ -100,15 +102,32 @@ font-size: 70px;
    padding: 10px;
    align-items:center;
    }
-   saudaçao{
+   .saudaçao{
       color: mediumspringgreen;
    }
+@media (max-width: 768px) {
+    .apresentacao {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
 
+    .tecnologias {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .botoes {
+        justify-content: center;
+    }
+}
+
+      
     </style>
 </head>
 <body>
    <div class="apresentaçao">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRULvoX_6u2hXNEvawRQ23KKpB0rPBdLIMT3qlfH_7XoA&s=10"  alt="foto do jp">
+    <img src="gato.png"  alt="gato com oculos fodas">
     <div class="texto">
       <h1> bem vindo ao meu portifolio</h1>
        <p class="saudaçao">ola meu nome e <span>JP</span></p>
